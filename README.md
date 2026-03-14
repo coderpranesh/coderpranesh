@@ -1,104 +1,171 @@
 <h1 align="center">Hi 👋, I'm Pranesh Kumar</h1>
-<h3 align="center">AI & Data Science Student | Backend Developer | Flask Enthusiast</h3>
 
 <p align="center">
-🎓 B.Tech in Artificial Intelligence & Data Science <br>
-🏫 Jaipur Engineering College and Research Center <br>
-💡 Passionate about building scalable web applications and solving real-world problems
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Software+Engineer;Python+Developer;Full+Stack+Developer;Backend+Developer;DSA+in+Java+Enthusiast"/>
+</p>
+
+<p align="center">
+<a href="mailto:praneshk967@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/pranesh-kumar-">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/coderpranesh">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 AI & Data Science Undergraduate  
-- 💻 Backend Developer specializing in **Python & Flask**
-- 🌱 Currently learning **Advanced Backend Development & MERN Stack**
-- 🔭 Working on **Web Applications and Automation Tools**
-- 📊 Interested in **AI, Data Science, and Full Stack Development**
-- 📫 Reach me at: **your-email@example.com**
+🔭 I’m currently working on **scalable full-stack applications using Python and Flask**
+
+🤝 I’m looking to collaborate on **open-source backend and full-stack projects**
+
+🆘 I’m looking for help with **System Design and Distributed Systems**
+
+🌱 I’m currently learning **Advanced Backend Development and DSA in Java**
+
+💬 Ask me about **Python, Flask, REST APIs, Databases, and Web Development**
+
+⚡ Fun fact: I enjoy solving algorithmic challenges and have solved **200+ coding problems**
 
 ---
 
 ## 🛠 Tech Stack
 
-### 💻 Programming Languages
+### Programming Languages
+
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp,js" />
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js"/>
 </p>
 
-### 🌐 Web Development
+### Backend Development
+
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,flask" />
+<img src="https://skillicons.dev/icons?i=flask,django,nodejs"/>
 </p>
 
-### 🗄 Databases
+### Frontend Development
+
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,vue"/>
 </p>
 
-### ⚙ Tools & Platforms
+### Databases & Caching
+
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis"/>
 </p>
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux"/>
+</p>
+
+Other Technologies  
+REST APIs • JWT • OAuth2 • Celery • SQLAlchemy • NumPy • Pandas • Matplotlib
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🧠 Quiz Master
-Flask-based quiz platform with **Admin & User dashboards**, authentication, subject/chapter management, and score tracking.
+### 🚗 Vehicle Parking Management System
+Flask • Vue.js • Redis • Celery • PostgreSQL
 
-### 📚 ClassFlow
-A classroom management system designed for **assignment distribution and academic communication**.
+- Built scalable backend with JWT authentication  
+- Developed 15+ REST APIs for parking management  
+- Reduced API latency using Redis caching  
+- Implemented asynchronous background tasks
 
-### 🌐 InternPort
-A platform to **connect students with internship opportunities**, improving career accessibility.
+---
 
-### 🏥 Hospital Management System
-Web application to manage **patient records, appointments, and hospital workflows**.
+### 🧠 Quiz Master – Online Quiz Platform
+Flask • Vue.js • Redis
 
-### 🚗 Vehicle Parking App
-Parking management system with **slot allocation, tracking, and booking features**.
+- Full-stack quiz system with analytics and scoring  
+- Implemented OAuth 2.0 authentication  
+- Improved performance using background workers  
+- CI/CD based deployment
+
+---
+
+### 🤝 Influencer–Sponsor Collaboration Platform
+Flask • Jinja2 • SQLite
+
+- Role-based collaboration platform  
+- Campaign workflow management  
+- Optimized queries and improved page load time
+
+---
+
+### 🌦 WeatherOn – Real-Time Weather Dashboard
+Flask • JavaScript • Bootstrap
+
+- Real-time weather data integration  
+- 5-day forecast system  
+- Autocomplete city search  
+- Mobile-first responsive UI
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=coderpranesh&show_icons=true&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api?username=coderpranesh&show_icons=true&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=coderpranesh&layout=compact&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=coderpranesh&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
 
-## 📈 GitHub Activity
+## 📈 Contribution Activity
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=coderpranesh&theme=tokyo-night" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=coderpranesh&theme=tokyo-night"/>
 </p>
 
 ---
 
 ## 🏆 Achievements
 
-- Built multiple **full-stack web applications using Flask**
-- Strong understanding of **backend architecture and database design**
-- Experience working with **authentication systems, CRUD operations, and REST APIs**
+🏅 Solved **200+ algorithmic problems** across LeetCode, GFG, and HackerRank  
+
+🏅 Ranked **Top Performer in Clash of Coders among 900+ participants**
+
+🏅 Selected participant in **Smart India Hackathon**
+
+---
+
+## 📜 Certifications
+
+✔ Diploma in Programming — IIT Madras  
+
+✔ Data Structures and Algorithms in Java — Scaler  
+
+✔ Software Engineer Intern Certification — HackerRank  
+
+✔ SQL (Advanced) — HackerRank
 
 ---
 
 ## 🌐 Connect With Me
 
-<p>
-<a href="https://github.com/coderpranesh"><img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"></a>
-<a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"></a>
-<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"></a>
-</p>
+📧 praneshk967@gmail.com  
+
+🔗 LinkedIn  
+https://linkedin.com/in/pranesh-kumar-  
+
+💻 GitHub  
+https://github.com/coderpranesh  
 
 ---
 
-⭐ **"Code. Learn. Build. Improve. Repeat."**
+<p align="center">
+⭐ <b>Code. Learn. Build. Improve. Repeat.</b>
+</p>
